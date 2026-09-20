@@ -8,8 +8,7 @@
 | Asignatura | Telemática / Internet: Arquitectura y Protocolos |
 | Versión del protocolo | 2.0 |
 | Lenguajes de implementación | C y Python |
-| Responsables de la primera versión | Isa C y Wendy |
-| Revisión técnica | Todo el equipo |
+| Elaboración y revisión | Todo el equipo |
 
 ---
 
